@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#f7f8fa"/>
+<style>text{font-family:Arial,sans-serif;fill:#182c3a} .small{font-size:17px}.normal{font-size:20px}.head{font-size:25px;font-weight:bold}</style>
+<text x="60" y="55" class="head">AURA · Ein Servo, drei Geschwindigkeiten</text>
+<text x="60" y="88" class="normal">DS3225 MG + MuseLab nanoESP32-C6 · 5-V-Einzeltest ohne Last</text>
+<text x="60" y="120" class="small">Logische Verbindungen, keine physische Pin- oder Steckeranordnung. Boardvariante prüfen.</text>
+<rect x="60" y="170" width="300" height="280" rx="8" fill="#fff" stroke="#aebbc5" stroke-width="2"/>
+<text x="85" y="210" class="head">ESP32-C6</text>
+<text x="85" y="240" class="small">MuseLab nanoESP32-C6</text>
+<text x="85" y="285" class="normal">GPIO18 →</text>
+<text x="85" y="420" class="normal">GND →</text>
+<text x="85" y="335" class="normal">USB vom Computer</text>
+<text x="85" y="365" class="small">CH343-Buchse</text>
+<text x="85" y="392" class="small">5V / 3V3 frei lassen</text>
+<rect x="920" y="170" width="225" height="280" rx="8" fill="#fff" stroke="#aebbc5" stroke-width="2"/>
+<text x="945" y="210" class="head">DS3225 MG</text>
+<text x="945" y="240" class="small">Positionsservo</text>
+<text x="945" y="277" class="normal">Signal</text>
+<text x="945" y="357" class="normal">V+  5,0 V</text>
+<text x="945" y="427" class="normal">GND</text>
+<path d="M360 270 H450 M520 270 H920" fill="none" stroke="#d18b17" stroke-width="4" stroke-linejoin="round"/>
+<rect x="450" y="258" width="70" height="24" rx="8" fill="#fff" stroke="#aebbc5" stroke-width="2"/>
+<text x="450" y="245" class="small">R1 220 Ω</text>
+<text x="560" y="245" class="small">3,3-V-PWM</text>
+<path d="M650 270 V300 M650 350 V420" fill="none" stroke="#d18b17" stroke-width="4" stroke-linejoin="round"/>
+<rect x="638" y="300" width="24" height="50" rx="8" fill="#fff" stroke="#aebbc5" stroke-width="2"/>
+<text x="675" y="320" class="small">R2</text>
+<text x="675" y="344" class="small">10 kΩ</text>
+<circle cx="650" cy="270" r="5" fill="#d18b17"/>
+<path d="M360 420 H920 M740 420 V640 H360" fill="none" stroke="#263746" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="650" cy="420" r="5" fill="#263746"/>
+<circle cx="740" cy="420" r="5" fill="#263746"/>
+<text x="405" y="460" class="small">Gemeinsame Signalmasse / DC-Minus</text>
+<rect x="60" y="520" width="300" height="170" rx="8" fill="#fff" stroke="#aebbc5" stroke-width="2"/>
+<text x="85" y="558" class="head">Externe 5,0 V DC</text>
+<text x="85" y="590" class="normal">+  →</text>
+<text x="85" y="646" class="normal">−  →</text>
+<text x="85" y="674" class="small">Nur berührungssichere Versorgung</text>
+<path d="M360 580 H430 M500 580 H580 M640 580 H800 V350 H920" fill="none" stroke="#f7f8fa" stroke-width="10" stroke-linejoin="round"/>
+<path d="M360 580 H430 M500 580 H580 M640 580 H800 V350 H920" fill="none" stroke="#d64c4c" stroke-width="4" stroke-linejoin="round"/>
+<rect x="430" y="568" width="70" height="24" rx="8" fill="#fff" stroke="#aebbc5" stroke-width="2"/>
+<text x="435" y="550" class="small">F1</text>
+<path d="M580 580 L630 555 M640 580 H655" fill="none" stroke="#d64c4c" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="580" cy="580" r="5" fill="#d64c4c"/>
+<circle cx="640" cy="580" r="5" fill="#d64c4c"/>
+<text x="580" y="535" class="small">S1 AUS / EIN</text>
+<text x="405" y="620" class="small">F1 passend zu Leitung und Steckern auslegen.</text>
+<text x="405" y="680" class="small">70-A-Netzteil niemals ungesichert anschließen.</text>
+<path d="M850 350 V378 M834 378 H866 M834 391 H866 M850 391 V420" fill="none" stroke="#263746" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="850" cy="350" r="5" fill="#d64c4c"/>
+<circle cx="850" cy="420" r="5" fill="#263746"/>
+<text x="817" y="373" class="small">+</text>
+<text x="790" y="308" class="small">C1 1000 µF</text>
+<text x="790" y="330" class="small">≥ 10 V, gepolt</text>
+<text x="60" y="735" class="small">Start: a → Mitte; dann 1 / 2 / 3 → je 3 / 10 / 30 s pro Teilfahrt. Erste Zentrierung kann schnell sein.</text>
+<text x="60" y="768" class="small">s = Sollwert halten · x = PWM aus · S1 = Versorgung trennen. Noch kein Hardwaretest durchgeführt.</text>
+</svg>

@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1310" viewBox="0 0 1500 1310">
+<title>AURA · Raspberry Pi 5 und GC9B72, SPI0</title>
+<defs>
+<linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
+<stop stop-color="#f7fafb"/>
+<stop offset="0.55" stop-color="#c5d3d9"/>
+<stop offset="1" stop-color="#a1b5c1"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1500" height="1310" rx="0" fill="#f6f7f4" stroke="none" stroke-width="0"/>
+<text x="47" y="64" fill="#152936" font-family="Arial" font-weight="700" font-size="49" text-anchor="start">Raspberry Pi 5  ×  GC9B72</text>
+<text x="1450" y="59" fill="#12694f" font-family="Arial" font-weight="700" font-size="24" text-anchor="end">AURA    /    SPI0    /    DRAUFSICHT</text>
+<text x="48" y="108" fill="#465e6a" font-family="Arial" font-weight="400" font-size="28" text-anchor="start">GPIO-Leiste oben, USB und LAN rechts. Die Zahlen in den Kontakten sind die physischen Pins.</text>
+<rect x="45" y="241" width="1400" height="654" rx="42" fill="#12694f" stroke="#0c503e" stroke-width="4"/>
+<circle cx="104" cy="301" r="25" fill="#f6f7f4" stroke="#c7dabd" stroke-width="8"/>
+<circle cx="104" cy="836" r="25" fill="#f6f7f4" stroke="#c7dabd" stroke-width="8"/>
+<circle cx="1130" cy="301" r="25" fill="#f6f7f4" stroke="#c7dabd" stroke-width="8"/>
+<circle cx="1130" cy="836" r="25" fill="#f6f7f4" stroke="#c7dabd" stroke-width="8"/>
+<rect x="1182" y="266" width="285" height="175" rx="8" fill="url(#metal)" stroke="#627e85" stroke-width="4"/>
+<rect x="1443" y="266" width="13" height="175" rx="2" fill="#8298a7" stroke="none" stroke-width="0"/>
+<rect x="1210" y="282" width="60" height="21" rx="5" fill="#8ba2ac" stroke="none" stroke-width="0"/>
+<rect x="1210" y="401" width="60" height="21" rx="5" fill="#8ba2ac" stroke="none" stroke-width="0"/>
+<text x="1322" y="363" fill="#152936" font-family="Arial" font-weight="700" font-size="33" text-anchor="middle">USB</text>
+<rect x="1182" y="466" width="285" height="175" rx="8" fill="url(#metal)" stroke="#627e85" stroke-width="4"/>
+<rect x="1443" y="466" width="13" height="175" rx="2" fill="#8298a7" stroke="none" stroke-width="0"/>
+<rect x="1210" y="482" width="60" height="21" rx="5" fill="#8ba2ac" stroke="none" stroke-width="0"/>
+<rect x="1210" y="601" width="60" height="21" rx="5" fill="#8ba2ac" stroke="none" stroke-width="0"/>
+<text x="1322" y="563" fill="#152936" font-family="Arial" font-weight="700" font-size="33" text-anchor="middle">USB</text>
+<rect x="1182" y="674" width="285" height="175" rx="8" fill="url(#metal)" stroke="#627e85" stroke-width="4"/>
+<rect x="1443" y="674" width="13" height="175" rx="2" fill="#8298a7" stroke="none" stroke-width="0"/>
+<rect x="1210" y="690" width="60" height="21" rx="5" fill="#8ba2ac" stroke="none" stroke-width="0"/>
+<rect x="1210" y="809" width="60" height="21" rx="5" fill="#8ba2ac" stroke="none" stroke-width="0"/>
+<text x="1322" y="771" fill="#152936" font-family="Arial" font-weight="700" font-size="33" text-anchor="middle">LAN</text>
+<rect x="162" y="809" width="157" height="101" rx="9" fill="url(#metal)" stroke="#6f8994" stroke-width="3"/>
+<rect x="162" y="895" width="157" height="7" rx="1" fill="#768c95" stroke="none" stroke-width="0"/>
+<text x="240.5" y="865" fill="#152936" font-family="Arial" font-weight="700" font-size="26" text-anchor="middle">USB-C</text>
+<rect x="399" y="809" width="126" height="101" rx="9" fill="url(#metal)" stroke="#6f8994" stroke-width="3"/>
+<rect x="399" y="895" width="126" height="7" rx="1" fill="#768c95" stroke="none" stroke-width="0"/>
+<text x="462" y="865" fill="#152936" font-family="Arial" font-weight="700" font-size="26" text-anchor="middle">µHDMI</text>
+<rect x="595" y="809" width="126" height="101" rx="9" fill="url(#metal)" stroke="#6f8994" stroke-width="3"/>
+<rect x="595" y="895" width="126" height="7" rx="1" fill="#768c95" stroke="none" stroke-width="0"/>
+<text x="658" y="865" fill="#152936" font-family="Arial" font-weight="700" font-size="26" text-anchor="middle">µHDMI</text>
+<rect x="825" y="652" width="66" height="213" rx="5" fill="#1c3031" stroke="none" stroke-width="0"/>
+<rect x="831" y="659" width="23" height="199" rx="3" fill="#e1e2d6" stroke="none" stroke-width="0"/>
+<rect x="879" y="672" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="680" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="688" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="696" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="704" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="712" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="720" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="728" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="736" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="744" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="752" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="760" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="768" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="776" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="784" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="792" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="800" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="808" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="816" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="824" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="832" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="879" y="840" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="938" y="652" width="66" height="213" rx="5" fill="#1c3031" stroke="none" stroke-width="0"/>
+<rect x="944" y="659" width="23" height="199" rx="3" fill="#e1e2d6" stroke="none" stroke-width="0"/>
+<rect x="992" y="672" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="680" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="688" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="696" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="704" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="712" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="720" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="728" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="736" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="744" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="752" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="760" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="768" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="776" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="784" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="792" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="800" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="808" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="816" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="824" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="832" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="992" y="840" width="15" height="4" rx="0" fill="#dcd5b4" stroke="none" stroke-width="0"/>
+<rect x="47" y="574" width="50" height="175" rx="5" fill="#152936" stroke="none" stroke-width="0"/>
+<rect x="59" y="579" width="24" height="165" rx="3" fill="#f1efe4" stroke="none" stroke-width="0"/>
+<rect x="342" y="595" width="220" height="175" rx="12" fill="#103b36" stroke="#91b2a1" stroke-width="3"/>
+<rect x="362" y="608" width="180" height="148" rx="8" fill="url(#metal)" stroke="none" stroke-width="0"/>
+<text x="452" y="695" fill="#465e6a" font-family="Arial" font-weight="700" font-size="28" text-anchor="middle">BCM2712</text>
+<rect x="601" y="603" width="148" height="149" rx="6" fill="#163839" stroke="#628b75" stroke-width="3"/>
+<text x="675" y="688" fill="#a1c5b5" font-family="Arial" font-weight="700" font-size="28" text-anchor="middle">RP1</text>
+<text x="199" y="649" fill="#d3e7d8" font-family="Arial" font-weight="700" font-size="30" text-anchor="middle">Raspberry</text>
+<text x="199" y="690" fill="#d3e7d8" font-family="Arial" font-weight="700" font-size="37" text-anchor="middle">Pi 5</text>
+<rect x="1028" y="617" width="48" height="14" rx="2" fill="#adc7a4" stroke="none" stroke-width="0"/>
+<rect x="1028" y="642" width="48" height="14" rx="2" fill="#adc7a4" stroke="none" stroke-width="0"/>
+<rect x="1028" y="667" width="48" height="14" rx="2" fill="#adc7a4" stroke="none" stroke-width="0"/>
+<rect x="1028" y="692" width="48" height="14" rx="2" fill="#adc7a4" stroke="none" stroke-width="0"/>
+<rect x="1028" y="717" width="48" height="14" rx="2" fill="#adc7a4" stroke="none" stroke-width="0"/>
+<rect x="1028" y="742" width="48" height="14" rx="2" fill="#adc7a4" stroke="none" stroke-width="0"/>
+<text x="1101" y="443" fill="#c0dace" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">J8</text>
+<rect x="147" y="251" width="939" height="112" rx="12" fill="#102029" stroke="#82ac9a" stroke-width="2"/>
+<path d="M178 346 V371 L178 432 V451" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 346 V371 L178 432 V451" stroke="#bd233a" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="452" width="196" height="88" rx="13" fill="#bd233a" stroke="#ffffff" stroke-width="3"/>
+<text x="178" y="490" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">VCC  ·  1</text>
+<text x="178" y="523" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">3,3 V</text>
+<rect x="157" y="310" width="42" height="42" rx="5" fill="#bd233a" stroke="#ffffff" stroke-width="3"/>
+<text x="178" y="339" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">1</text>
+<circle cx="178" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="178" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">2</text>
+<circle cx="224" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="224" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">3</text>
+<circle cx="224" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="224" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">4</text>
+<circle cx="270" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="270" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">5</text>
+<path d="M270 266 V244 L272 211 V202" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 266 V244 L272 211 V202" stroke="#111923" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="174" y="130" width="196" height="88" rx="13" fill="#111923" stroke="#ffffff" stroke-width="3"/>
+<text x="272" y="168" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">GND  ·  6</text>
+<text x="272" y="201" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">Masse</text>
+<circle cx="270" cy="282" r="20" fill="#111923" stroke="#ffffff" stroke-width="3"/>
+<text x="270" y="290" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">6</text>
+<circle cx="316" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="316" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">7</text>
+<circle cx="316" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="316" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">8</text>
+<circle cx="362" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="362" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">9</text>
+<circle cx="362" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="362" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">10</text>
+<circle cx="408" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="408" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">11</text>
+<circle cx="408" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="408" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">12</text>
+<circle cx="454" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="454" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">13</text>
+<circle cx="454" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="454" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">14</text>
+<circle cx="500" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="500" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">15</text>
+<circle cx="500" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="500" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">16</text>
+<path d="M546 346 V371 L443 432 V451" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M546 346 V371 L443 432 V451" stroke="#b44900" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="345" y="452" width="196" height="88" rx="13" fill="#b44900" stroke="#ffffff" stroke-width="3"/>
+<text x="443" y="490" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">BL  ·  17</text>
+<text x="443" y="523" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">3,3 V</text>
+<circle cx="546" cy="331" r="20" fill="#b44900" stroke="#ffffff" stroke-width="3"/>
+<text x="546" y="339" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">17</text>
+<path d="M546 266 V244 L510 211 V202" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M546 266 V244 L510 211 V202" stroke="#7135a9" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="412" y="130" width="196" height="88" rx="13" fill="#7135a9" stroke="#ffffff" stroke-width="3"/>
+<text x="510" y="168" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">RST  ·  18</text>
+<text x="510" y="201" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">GPIO24</text>
+<circle cx="546" cy="282" r="20" fill="#7135a9" stroke="#ffffff" stroke-width="3"/>
+<text x="546" y="290" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">18</text>
+<path d="M592 346 V371 L674 432 V451" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M592 346 V371 L674 432 V451" stroke="#115dba" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="576" y="452" width="196" height="88" rx="13" fill="#115dba" stroke="#ffffff" stroke-width="3"/>
+<text x="674" y="490" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">SDA  ·  19</text>
+<text x="674" y="523" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">GPIO10</text>
+<circle cx="592" cy="331" r="20" fill="#115dba" stroke="#ffffff" stroke-width="3"/>
+<text x="592" y="339" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">19</text>
+<circle cx="592" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="592" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">20</text>
+<circle cx="638" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="638" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">21</text>
+<path d="M638 266 V244 L735 211 V202" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M638 266 V244 L735 211 V202" stroke="#a52179" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="637" y="130" width="196" height="88" rx="13" fill="#a52179" stroke="#ffffff" stroke-width="3"/>
+<text x="735" y="168" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">DC  ·  22</text>
+<text x="735" y="201" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">GPIO25</text>
+<circle cx="638" cy="282" r="20" fill="#a52179" stroke="#ffffff" stroke-width="3"/>
+<text x="638" y="290" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">22</text>
+<path d="M684 346 V371 L905 432 V451" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M684 346 V371 L905 432 V451" stroke="#00717d" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="807" y="452" width="196" height="88" rx="13" fill="#00717d" stroke="#ffffff" stroke-width="3"/>
+<text x="905" y="490" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">SCL  ·  23</text>
+<text x="905" y="523" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">GPIO11</text>
+<circle cx="684" cy="331" r="20" fill="#00717d" stroke="#ffffff" stroke-width="3"/>
+<text x="684" y="339" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">23</text>
+<path d="M684 266 V244 L960 211 V202" stroke="#ffffff" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M684 266 V244 L960 211 V202" stroke="#38640c" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="862" y="130" width="196" height="88" rx="13" fill="#38640c" stroke="#ffffff" stroke-width="3"/>
+<text x="960" y="168" fill="#ffffff" font-family="Arial" font-weight="700" font-size="31" text-anchor="middle">CS  ·  24</text>
+<text x="960" y="201" fill="#ffffff" font-family="Arial" font-weight="400" font-size="25" text-anchor="middle">GPIO8</text>
+<circle cx="684" cy="282" r="20" fill="#38640c" stroke="#ffffff" stroke-width="3"/>
+<text x="684" y="290" fill="#ffffff" font-family="Arial" font-weight="700" font-size="24" text-anchor="middle">24</text>
+<circle cx="730" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="730" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">25</text>
+<circle cx="730" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="730" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">26</text>
+<circle cx="776" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="776" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">27</text>
+<circle cx="776" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="776" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">28</text>
+<circle cx="822" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="822" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">29</text>
+<circle cx="822" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="822" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">30</text>
+<circle cx="868" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="868" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">31</text>
+<circle cx="868" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="868" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">32</text>
+<circle cx="914" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="914" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">33</text>
+<circle cx="914" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="914" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">34</text>
+<circle cx="960" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="960" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">35</text>
+<circle cx="960" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="960" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">36</text>
+<circle cx="1006" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="1006" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">37</text>
+<circle cx="1006" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="1006" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">38</text>
+<circle cx="1052" cy="331" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="1052" y="339" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">39</text>
+<circle cx="1052" cy="282" r="20" fill="#364854" stroke="#52636b" stroke-width="1"/>
+<text x="1052" y="290" fill="#ccdae1" font-family="Arial" font-weight="700" font-size="21" text-anchor="middle">40</text>
+<text x="1247" y="170" fill="#9b2b18" font-family="Arial" font-weight="700" font-size="26" text-anchor="middle">Pin 2 und 4</text>
+<text x="1247" y="206" fill="#9b2b18" font-family="Arial" font-weight="700" font-size="27" text-anchor="middle">5 V · kein Display</text>
+<text x="49" y="979" fill="#152936" font-family="Arial" font-weight="700" font-size="37" text-anchor="start">Display von hinten</text>
+<text x="1451" y="977" fill="#465e6a" font-family="Arial" font-weight="400" font-size="27" text-anchor="end">Lötleiste unten wie auf deinem Foto</text>
+<rect x="45" y="1003" width="1410" height="180" rx="21" fill="#13496b" stroke="none" stroke-width="0"/>
+<circle cx="138" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="138" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">TE</text>
+<rect x="82" y="1120" width="112" height="47" rx="10" fill="#355976" stroke="#86a7bf" stroke-width="2"/>
+<text x="138" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">offen</text>
+<circle cx="274" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="274" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">SDO</text>
+<rect x="218" y="1120" width="112" height="47" rx="10" fill="#355976" stroke="#86a7bf" stroke-width="2"/>
+<text x="274" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">offen</text>
+<circle cx="410" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="410" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">BL</text>
+<rect x="354" y="1120" width="112" height="47" rx="10" fill="#b44900" stroke="#ffffff" stroke-width="2"/>
+<text x="410" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 17</text>
+<circle cx="546" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="546" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">CS</text>
+<rect x="490" y="1120" width="112" height="47" rx="10" fill="#38640c" stroke="#ffffff" stroke-width="2"/>
+<text x="546" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 24</text>
+<circle cx="682" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="682" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">DC</text>
+<rect x="626" y="1120" width="112" height="47" rx="10" fill="#a52179" stroke="#ffffff" stroke-width="2"/>
+<text x="682" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 22</text>
+<circle cx="818" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="818" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">RST</text>
+<rect x="762" y="1120" width="112" height="47" rx="10" fill="#7135a9" stroke="#ffffff" stroke-width="2"/>
+<text x="818" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 18</text>
+<circle cx="954" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="954" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">SDA</text>
+<rect x="898" y="1120" width="112" height="47" rx="10" fill="#115dba" stroke="#ffffff" stroke-width="2"/>
+<text x="954" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 19</text>
+<circle cx="1090" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="1090" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">SCL</text>
+<rect x="1034" y="1120" width="112" height="47" rx="10" fill="#00717d" stroke="#ffffff" stroke-width="2"/>
+<text x="1090" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 23</text>
+<circle cx="1226" cy="1044" r="18" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="1226" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">VCC</text>
+<rect x="1170" y="1120" width="112" height="47" rx="10" fill="#bd233a" stroke="#ffffff" stroke-width="2"/>
+<text x="1226" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 1</text>
+<rect x="1343" y="1025" width="38" height="38" rx="2" fill="#0a2641" stroke="#f5bb7c" stroke-width="7"/>
+<text x="1362" y="1105" fill="#ffffff" font-family="Arial" font-weight="700" font-size="29" text-anchor="middle">GND</text>
+<rect x="1306" y="1120" width="112" height="47" rx="10" fill="#111923" stroke="#ffffff" stroke-width="2"/>
+<text x="1362" y="1153" fill="#ffffff" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle">Pin 6</text>
+<text x="48" y="1237" fill="#152936" font-family="Arial" font-weight="700" font-size="29" text-anchor="start">Nur stromlos verdrahten. VCC und BL an 3,3 V. BL bleibt beim Farbtest eingeschaltet.</text>
+<text x="48" y="1281" fill="#465e6a" font-family="Arial" font-weight="400" font-size="26" text-anchor="start">AI HAT+ zur Orientierung ausgeblendet. Bei durchgehender 1:1-Leiste bleibt die Pinbelegung gleich.</text>
+</svg>

@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1170" viewBox="0 0 1680 1170" role="img" aria-labelledby="title description">
+<title id="title">AURA – Schaltplan für den MuseLab nanoESP32-C6</title>
+<desc id="description">Modulverdrahtung für zwei S2209, zwei adressierbare 5-V-LED-Streifen und Raspberry Pi 5 mit USB.</desc>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1680" height="1170" rx="0" fill="#f0f4f3" stroke="#f0f4f3" stroke-width="1.5"/>
+<text x="43" y="59" text-anchor="start" font-size="38" fill="#152a37" font-weight="700">AURA · Schaltplan für den MuseLab nanoESP32-C6</text>
+<text x="46" y="91" text-anchor="start" font-size="21" fill="#405868" font-weight="400">Zwei S2209-Schrittmotortreiber · Zwei LED-Streifen · USB zum Raspberry Pi 5</text>
+<rect x="42" y="123" width="1596" height="520" rx="12" fill="#ffffff" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="67" y="161" text-anchor="start" font-size="25" fill="#152a37" font-weight="700">Controller und Motoren</text>
+<text x="1596" y="160" text-anchor="end" font-size="16" fill="#405868" font-weight="500">Gleiche Netznamen elektrisch verbinden</text>
+<rect x="73" y="186" width="405" height="72" rx="12" fill="#f7fafc" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="90" y="213" text-anchor="start" font-size="21" fill="#152a37" font-weight="700">Raspberry Pi 5</text>
+<text x="90" y="234" text-anchor="start" font-size="15" fill="#405868" font-weight="400">USB-Hostport · Pi mit eigener Stromversorgung</text>
+<polyline points="245,258 245,294" fill="none" stroke="#285b89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="259" y="281" text-anchor="start" font-size="15" fill="#285b89" font-weight="600">USB-Datenkabel</text>
+<rect x="73" y="294" width="405" height="327" rx="12" fill="#edf5fb" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="91" y="323" text-anchor="start" font-size="22" fill="#152a37" font-weight="700">MuseLab nanoESP32-C6</text>
+<text x="91" y="344" text-anchor="start" font-size="15" fill="#405868" font-weight="400">Nativer USB-C-Port J5</text>
+<rect x="815" y="314" width="392" height="120" rx="12" fill="#f7fafc" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="831" y="338" text-anchor="start" font-size="20" fill="#152a37" font-weight="700">U1 · S2209 V4.0</text>
+<text x="831" y="363" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">STEP</text>
+<polyline points="478,358 815,358" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="831" y="387" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">DIR</text>
+<polyline points="478,382 815,382" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="831" y="411" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">EN</text>
+<polyline points="478,406 815,406" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="744,406 744,430 733,430" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<circle cx="744" cy="406" r="3.5" fill="#285b89"/>
+<polyline points="655,430 672.0,430" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<rect x="672.0" y="424" width="44" height="12" rx="0" fill="#ffffff" stroke="#285b89" stroke-width="1.5"/>
+<polyline points="716.0,430 733,430" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="694.0" y="418" text-anchor="middle" font-size="14" fill="#285b89" font-weight="600">R1  10 kΩ</text>
+<text x="647" y="435" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">3V3</text>
+<text x="907" y="365" text-anchor="start" font-size="14" fill="#ae4223" font-weight="700">VM → +12_M</text>
+<text x="907" y="386" text-anchor="start" font-size="14" fill="#19684e" font-weight="700">VIO, MS1, MS2 → 3V3</text>
+<text x="907" y="407" text-anchor="start" font-size="14" fill="#405868" font-weight="650">Beide GND → GND</text>
+<text x="907" y="425" text-anchor="start" font-size="13" fill="#405868" font-weight="400">C1 direkt an VM/GND</text>
+<rect x="1381" y="325" width="228" height="105" rx="12" fill="#f7fafc" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="1396" y="349" text-anchor="start" font-size="19" fill="#152a37" font-weight="700">M1 · Pan / unten</text>
+<text x="1396" y="371" text-anchor="start" font-size="15" fill="#405868" font-weight="400">NEMA17 gross</text>
+<text x="1396" y="392" text-anchor="start" font-size="14" fill="#152a37" font-weight="400">A1/A2 · Wicklung A</text>
+<text x="1396" y="413" text-anchor="start" font-size="14" fill="#152a37" font-weight="400">B1/B2 · Wicklung B</text>
+<text x="1191" y="356" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">A1</text>
+<polyline points="1207,351 1381,351" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1191" y="377" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">A2</text>
+<polyline points="1207,372 1381,372" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1191" y="398" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">B1</text>
+<polyline points="1207,393 1381,393" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1191" y="419" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">B2</text>
+<polyline points="1207,414 1381,414" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<rect x="815" y="450" width="392" height="120" rx="12" fill="#f7fafc" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="831" y="474" text-anchor="start" font-size="20" fill="#152a37" font-weight="700">U2 · S2209 V4.0</text>
+<text x="831" y="499" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">STEP</text>
+<polyline points="478,494 815,494" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="831" y="523" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">DIR</text>
+<polyline points="478,518 815,518" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="831" y="547" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">EN</text>
+<polyline points="478,542 815,542" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="744,542 744,566 733,566" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<circle cx="744" cy="542" r="3.5" fill="#285b89"/>
+<polyline points="655,566 672.0,566" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<rect x="672.0" y="560" width="44" height="12" rx="0" fill="#ffffff" stroke="#285b89" stroke-width="1.5"/>
+<polyline points="716.0,566 733,566" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="694.0" y="554" text-anchor="middle" font-size="14" fill="#285b89" font-weight="600">R2  10 kΩ</text>
+<text x="647" y="571" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">3V3</text>
+<text x="907" y="501" text-anchor="start" font-size="14" fill="#ae4223" font-weight="700">VM → +12_M</text>
+<text x="907" y="522" text-anchor="start" font-size="14" fill="#19684e" font-weight="700">VIO, MS1, MS2 → 3V3</text>
+<text x="907" y="543" text-anchor="start" font-size="14" fill="#405868" font-weight="650">Beide GND → GND</text>
+<text x="907" y="561" text-anchor="start" font-size="13" fill="#405868" font-weight="400">C2 direkt an VM/GND</text>
+<rect x="1381" y="461" width="228" height="105" rx="12" fill="#f7fafc" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="1396" y="485" text-anchor="start" font-size="19" fill="#152a37" font-weight="700">M2 · Tilt / oben</text>
+<text x="1396" y="507" text-anchor="start" font-size="15" fill="#405868" font-weight="400">NEMA17 flach</text>
+<text x="1396" y="528" text-anchor="start" font-size="14" fill="#152a37" font-weight="400">A1/A2 · Wicklung A</text>
+<text x="1396" y="549" text-anchor="start" font-size="14" fill="#152a37" font-weight="400">B1/B2 · Wicklung B</text>
+<text x="1191" y="492" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">A1</text>
+<polyline points="1207,487 1381,487" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1191" y="513" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">A2</text>
+<polyline points="1207,508 1381,508" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1191" y="534" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">B1</text>
+<polyline points="1207,529 1381,529" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1191" y="555" text-anchor="end" font-size="14" fill="#19684e" font-weight="700">B2</text>
+<polyline points="1207,550 1381,550" fill="none" stroke="#19684e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="94" y="363" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">Pan STEP</text>
+<text x="463" y="363" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO18 · J6/12</text>
+<text x="94" y="387" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">Pan DIR</text>
+<text x="463" y="387" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO19 · J6/11</text>
+<text x="94" y="411" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">Pan EN</text>
+<text x="463" y="411" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO20 · J6/10</text>
+<text x="94" y="499" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">Tilt STEP</text>
+<text x="463" y="499" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO0 · J1/8</text>
+<text x="94" y="523" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">Tilt DIR</text>
+<text x="463" y="523" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO1 · J1/9</text>
+<text x="94" y="547" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">Tilt EN</text>
+<text x="463" y="547" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO2 · J6/2</text>
+<text x="94" y="577" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">LED unten</text>
+<text x="463" y="577" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO21 · J6/9</text>
+<text x="94" y="603" text-anchor="start" font-size="16" fill="#152a37" font-weight="600">LED oben</text>
+<text x="463" y="603" text-anchor="end" font-size="16" fill="#285b89" font-weight="650">GPIO22 · J6/8</text>
+<polyline points="478,572 548,572" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="558" y="577" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">DATA_U</text>
+<polyline points="478,598 548,598" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="558" y="603" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">DATA_O</text>
+<text x="817" y="610" text-anchor="start" font-size="16" fill="#19684e" font-weight="650">3V3 vom ESP (J1/2) · GND vom ESP (z. B. J1/1)</text>
+<text x="817" y="630" text-anchor="start" font-size="15" fill="#405868" font-weight="400">MS1 und MS2 HIGH → 1/16-Mikroschritte · EN aktiv LOW</text>
+<rect x="42" y="667" width="585" height="450" rx="12" fill="#ffffff" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="64" y="705" text-anchor="start" font-size="24" fill="#152a37" font-weight="700">12 V und gemeinsame Masse</text>
+<rect x="66" y="731" width="182" height="89" rx="12" fill="#fbf4ef" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="83" y="758" text-anchor="start" font-size="21" fill="#152a37" font-weight="700">12 V DC</text>
+<text x="83" y="779" text-anchor="start" font-size="15" fill="#405868" font-weight="400">Netzteilausgang</text>
+<text x="236" y="777" text-anchor="end" font-size="18" fill="#ae4223" font-weight="700">+</text>
+<text x="236" y="800" text-anchor="end" font-size="18" fill="#152a37" font-weight="700">−</text>
+<polyline points="248,771 280,771 280,751 323,751" fill="none" stroke="#ae4223" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="280,771 280,814 323,814" fill="none" stroke="#ae4223" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<circle cx="280" cy="771" r="3.5" fill="#ae4223"/>
+<rect x="324" y="743" width="42" height="16" rx="0" fill="#ffffff" stroke="#ae4223" stroke-width="1.5"/>
+<polyline points="327,751 363,751" fill="none" stroke="#ae4223" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="345" y="736" text-anchor="middle" font-size="15" fill="#ae4223" font-weight="700">F1</text>
+<rect x="324" y="806" width="42" height="16" rx="0" fill="#ffffff" stroke="#ae4223" stroke-width="1.5"/>
+<polyline points="327,814 363,814" fill="none" stroke="#ae4223" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="345" y="799" text-anchor="middle" font-size="15" fill="#ae4223" font-weight="700">F2</text>
+<polyline points="367,751 426,751" fill="none" stroke="#ae4223" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="433" y="756" text-anchor="start" font-size="16" fill="#ae4223" font-weight="700">+12_M</text>
+<polyline points="367,814 404,814" fill="none" stroke="#ae4223" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<rect x="404" y="786" width="159" height="53" rx="12" fill="#eef8f7" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="483" y="809" text-anchor="middle" font-size="16" fill="#152a37" font-weight="700">DC/DC-Wandler</text>
+<text x="483" y="828" text-anchor="middle" font-size="14" fill="#076c78" font-weight="700">12 → 5 V</text>
+<polyline points="563,814 597,814" fill="none" stroke="#076c78" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="597" y="839" text-anchor="end" font-size="14" fill="#076c78" font-weight="700">+5_LED</text>
+<polyline points="248,795 261,795 261,867 483,867 483,839" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<circle cx="261" cy="867" r="3.5" fill="#152a37"/>
+<polyline points="249,867 273,867" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="253,871 269,871" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="257,875 265,875" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="261" y="891" text-anchor="middle" font-size="13" fill="#405868" font-weight="400">GND</text>
+<text x="487" y="892" text-anchor="end" font-size="13" fill="#405868" font-weight="400">Wandler-GND</text>
+<text x="122" y="918" text-anchor="middle" font-size="15" fill="#ae4223" font-weight="700">+12_M</text>
+<polyline points="122,927 122,945" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="112,945 132,945" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="112,951 132,951" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="122,951 122,969" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="110,969 134,969" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="114,973 130,973" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="118,977 126,977" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="138" y="945" text-anchor="start" font-size="14" fill="#ae4223" font-weight="700">+</text>
+<text x="147" y="954" text-anchor="start" font-size="14" fill="#152a37" font-weight="600">C1  470 µF / 50 V</text>
+<text x="366" y="918" text-anchor="middle" font-size="15" fill="#ae4223" font-weight="700">+12_M</text>
+<polyline points="366,927 366,945" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="356,945 376,945" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="356,951 376,951" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="366,951 366,969" fill="none" stroke="#152a37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="354,969 378,969" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="358,973 374,973" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="362,977 370,977" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="382" y="945" text-anchor="start" font-size="14" fill="#ae4223" font-weight="700">+</text>
+<text x="391" y="954" text-anchor="start" font-size="14" fill="#152a37" font-weight="600">C2  470 µF / 50 V</text>
+<text x="64" y="1010" text-anchor="start" font-size="16" fill="#152a37" font-weight="550">C1 und C2 je direkt an VM/GND des Treibers.</text>
+<text x="64" y="1042" text-anchor="start" font-size="16" fill="#152a37" font-weight="550">GND verbindet ESP, beide Treiber, Wandler und LEDs.</text>
+<text x="64" y="1071" text-anchor="start" font-size="15" fill="#405868" font-weight="400">Motor- und LED-Rückleitungen zum DC-Massepunkt.</text>
+<text x="64" y="1096" text-anchor="start" font-size="15" fill="#405868" font-weight="400">+5_LED bleibt getrennt von USB-5 V und ESP-5 V.</text>
+<rect x="647" y="667" width="991" height="450" rx="12" fill="#ffffff" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="671" y="705" text-anchor="start" font-size="24" fill="#152a37" font-weight="700">LED-Zweig · für 5-V-DIN-Streifen</text>
+<text x="672" y="731" text-anchor="start" font-size="16" fill="#405868" font-weight="400">Bandspannung und Dateneingang vor dem Anschluss am Produkt prüfen.</text>
+<rect x="889" y="763" width="206" height="214" rx="12" fill="#eef8f7" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="992" y="789" text-anchor="middle" font-size="19" fill="#152a37" font-weight="700">U3 · SN74AHCT125</text>
+<text x="671" y="837" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">DATA_U</text>
+<polyline points="744,832 889,832" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="900" y="837" text-anchor="start" font-size="14" fill="#285b89" font-weight="700">1A / 2</text>
+<text x="1084" y="837" text-anchor="end" font-size="14" fill="#285b89" font-weight="700">1Y / 3</text>
+<polyline points="1095,832 1199.5,832" fill="none" stroke="#076c78" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<rect x="1199.5" y="826" width="44" height="12" rx="0" fill="#ffffff" stroke="#076c78" stroke-width="1.5"/>
+<polyline points="1243.5,832 1348,832" fill="none" stroke="#076c78" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1221.5" y="820" text-anchor="middle" font-size="14" fill="#076c78" font-weight="600">R3  330 Ω</text>
+<rect x="1348" y="806" width="260" height="73" rx="12" fill="#f6fbf9" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="1360" y="826" text-anchor="start" font-size="17" fill="#152a37" font-weight="700">LED unten · DIN</text>
+<text x="1360" y="847" text-anchor="start" font-size="14" fill="#076c78" font-weight="650">+5 V → +5_LED  ·  GND → GND</text>
+<text x="1360" y="866" text-anchor="start" font-size="13" fill="#405868" font-weight="400">C4  680 µF / 10 V über +5 V/GND</text>
+<polyline points="814,832 814,845" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<circle cx="814" cy="832" r="3.5" fill="#285b89"/>
+<rect x="809" y="845" width="10" height="19" rx="0" fill="#ffffff" stroke="#285b89" stroke-width="1.5"/>
+<polyline points="814,864 814,873" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="802,873 826,873" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="806,877 822,877" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="810,881 818,881" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="804" y="859" text-anchor="end" font-size="13" fill="#285b89" font-weight="550">R5  100 kΩ</text>
+<text x="671" y="932" text-anchor="start" font-size="15" fill="#285b89" font-weight="700">DATA_O</text>
+<polyline points="744,927 889,927" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="900" y="932" text-anchor="start" font-size="14" fill="#285b89" font-weight="700">2A / 5</text>
+<text x="1084" y="932" text-anchor="end" font-size="14" fill="#285b89" font-weight="700">2Y / 6</text>
+<polyline points="1095,927 1199.5,927" fill="none" stroke="#076c78" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<rect x="1199.5" y="921" width="44" height="12" rx="0" fill="#ffffff" stroke="#076c78" stroke-width="1.5"/>
+<polyline points="1243.5,927 1348,927" fill="none" stroke="#076c78" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="1221.5" y="915" text-anchor="middle" font-size="14" fill="#076c78" font-weight="600">R4  330 Ω</text>
+<rect x="1348" y="901" width="260" height="73" rx="12" fill="#f6fbf9" stroke="#c5d3d9" stroke-width="1.5"/>
+<text x="1360" y="921" text-anchor="start" font-size="17" fill="#152a37" font-weight="700">LED oben · DIN</text>
+<text x="1360" y="942" text-anchor="start" font-size="14" fill="#076c78" font-weight="650">+5 V → +5_LED  ·  GND → GND</text>
+<text x="1360" y="961" text-anchor="start" font-size="13" fill="#405868" font-weight="400">C5  680 µF / 10 V über +5 V/GND</text>
+<polyline points="814,927 814,940" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<circle cx="814" cy="927" r="3.5" fill="#285b89"/>
+<rect x="809" y="940" width="10" height="19" rx="0" fill="#ffffff" stroke="#285b89" stroke-width="1.5"/>
+<polyline points="814,959 814,968" fill="none" stroke="#285b89" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="802,968 826,968" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="806,972 822,972" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<polyline points="810,976 818,976" fill="none" stroke="#152a37" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""/>
+<text x="804" y="954" text-anchor="end" font-size="13" fill="#285b89" font-weight="550">R6  100 kΩ</text>
+<text x="672" y="1009" text-anchor="start" font-size="16" fill="#152a37" font-weight="580">Pin 14 an +5_LED · Pins 1, 4, 7 an GND · C3 100 nF zwischen 14 und 7</text>
+<text x="672" y="1037" text-anchor="start" font-size="16" fill="#405868" font-weight="400">Unbenutzt · Pins 10, 13 an +5_LED · 9, 12 an GND · 8, 11 offen</text>
+<text x="672" y="1065" text-anchor="start" font-size="16" fill="#405868" font-weight="400">R3/R4 nahe am ersten Pixel · Plus der Elkos an +5_LED.</text>
+<text x="672" y="1093" text-anchor="start" font-size="15" fill="#405868" font-weight="400">Versorgung und Leitungen nach Pixelzahl und Strombedarf bemessen.</text>
+<text x="45" y="1150" text-anchor="start" font-size="15" fill="#405868" font-weight="400">AURA · Modulverdrahtung · Pinbelegung gegen Firmware und Herstellerpläne geprüft</text>
+<text x="1635" y="1150" text-anchor="end" font-size="15" fill="#405868" font-weight="400">02.12.2026</text>
+</g></svg>

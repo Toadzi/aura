@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<title>AURA — ESP32-C6, TMC2209 und NEMA17</title>
+<desc>Logischer Anschlussplan für MuseLab nanoESP32-C6 und FYSETC S2209 V4.0. GPIO18 STEP, GPIO19 DIR, GPIO20 EN. 10 kOhm Pull-up von EN nach 3,3 V. 220 Mikrofarad 35 V Elektrolytkondensator von VM nach GND. 12 V nur am Motortreiber. Gemeinsame Masse.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#142737;font-size:20px}
+.title{font-size:36px;font-weight:bold}.sub{font-size:20px;fill:#526776}.head{font-size:25px;font-weight:bold}.pin{font-size:21px;font-weight:bold}.small{font-size:17px}.note{font-size:19px}
+.block{fill:#f4f8fb;stroke:#9aaebb;stroke-width:2}.wire{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.logic{stroke:#147e96}.power{stroke:#cf3e3e}.ground{stroke:#344452}.en{stroke:#a66d13}.step{stroke:#1a6bb4}.dir{stroke:#6a56aa}.coilA{stroke:#b35123}.coilB{stroke:#517d36}
+</style></defs>
+<rect width="1600" height="1100" fill="white"/>
+<text x="65" y="65" class="title">AURA · Einzelmotor-Prüfstand</text>
+<text x="65" y="103" class="sub">MuseLab ESP32-C6 → S2209 V4.0 / TMC2209 → NEMA17 · STEP/DIR, ohne UART</text>
+<text x="65" y="136" class="small">Logischer Schaltplan: Pinpositionen schematisch. Immer nach der Beschriftung am realen Board verdrahten.</text>
+<!-- Controller -->
+<rect x="65" y="330" width="310" height="410" rx="16" class="block"/>
+<text x="90" y="370" class="head">ESP32-C6</text><text x="90" y="400" class="sub">MuseLab nanoESP32-C6</text>
+<text x="85" y="457" class="pin">GPIO20 → EN</text><text x="85" y="527" class="pin">GPIO18 → STEP</text><text x="85" y="597" class="pin">GPIO19 → DIR</text>
+<text x="215" y="355" class="small">3V3</text><text x="240" y="719" class="pin">GND</text>
+<rect x="100" y="650" width="120" height="42" rx="8" fill="white" stroke="#9aaebb" stroke-width="2"/>
+<text x="160" y="678" text-anchor="middle" class="small">USB-C</text>
+<text x="65" y="185" class="note">Versorgung über ein USB-Kabel.</text><text x="65" y="215" class="note">Kein 12-V-Anschluss am C6!</text>
+<!-- Driver -->
+<rect x="780" y="330" width="320" height="410" rx="16" class="block"/>
+<text x="940" y="385" text-anchor="middle" class="head">TMC2209</text>
+<text x="940" y="414" text-anchor="middle" class="sub">FYSETC S2209 V4.0</text>
+<text x="800" y="457" class="pin">EN</text><text x="800" y="527" class="pin">STEP</text><text x="800" y="597" class="pin">DIR</text>
+<text x="820" y="355" text-anchor="middle" class="small">VIO</text><text x="900" y="355" text-anchor="middle" class="small">MS1</text><text x="980" y="355" text-anchor="middle" class="small">MS2</text><text x="1060" y="355" text-anchor="middle" class="small">VM</text>
+<text x="1080" y="487" text-anchor="end" class="pin">A1</text><text x="1080" y="537" text-anchor="end" class="pin">A2</text><text x="1080" y="617" text-anchor="end" class="pin">B1</text><text x="1080" y="667" text-anchor="end" class="pin">B2</text>
+<text x="890" y="716" text-anchor="middle" class="small">GND</text><text x="990" y="716" text-anchor="middle" class="small">GND</text>
+<!-- 3V3 bus and pullup, deliberately no signal crossings -->
+<path d="M240 330 V250 H980 M820 250 V330 M900 250 V330 M980 250 V330" class="wire logic"/>
+<text x="420" y="230" class="pin" style="fill:#147e96">3,3 V · Logikversorgung</text>
+<path d="M620 250 V305 M620 375 V450" class="wire en"/>
+<rect x="608" y="305" width="24" height="70" fill="white" stroke="#a66d13" stroke-width="3"/>
+<text x="580" y="327" text-anchor="end" class="pin">R1 · 10 kΩ</text>
+<text x="580" y="355" text-anchor="end" class="small">Pull-up an EN</text>
+<text x="580" y="381" text-anchor="end" class="small">HIGH = Motor aus</text>
+<circle cx="620" cy="250" r="6" fill="#147e96"/><circle cx="820" cy="250" r="6" fill="#147e96"/><circle cx="900" cy="250" r="6" fill="#147e96"/>
+<text x="850" y="215" class="small">MS1 + MS2 an 3V3 → 1/16</text>
+<!-- signals -->
+<path d="M375 450 H780" class="wire en"/><circle cx="620" cy="450" r="6" fill="#a66d13"/>
+<path d="M375 520 H780" class="wire step"/>
+<path d="M375 590 H780" class="wire dir"/>
+<text x="430" y="505" class="small" style="fill:#1a6bb4">Schrittimpulse</text><text x="430" y="575" class="small" style="fill:#6a56aa">Drehrichtung</text>
+<!-- supply -->
+<rect x="1230" y="165" width="305" height="105" rx="13" fill="#fff5f3" stroke="#d99a90" stroke-width="2"/>
+<text x="1250" y="199" class="head">12 V DC · Netzteil</text><text x="1250" y="229" class="small">Nur Niedervoltseite dargestellt</text>
+<text x="1345" y="258" class="pin">+</text><text x="1490" y="258" class="pin">−</text>
+<path d="M1355 270 V310 H1060 V330" class="wire power"/>
+<!-- protective fuse symbol in line -->
+<rect x="1260" y="299" width="52" height="22" fill="white" stroke="#cf3e3e" stroke-width="2"/><path d="M1260 310 H1312" class="wire power"/>
+<text x="1278" y="291" class="small">F1*</text>
+<!-- cap -->
+<path d="M1170 310 V350 M1170 370 V420" class="wire power"/>
+<path d="M1147 350 H1193 M1147 370 H1193" fill="none" stroke="#344452" stroke-width="4"/>
+<circle cx="1170" cy="310" r="6" fill="#cf3e3e"/>
+<text x="1120" y="349" class="pin" style="fill:#cf3e3e">+</text><text x="1120" y="385" class="pin">−</text>
+<text x="1210" y="356" class="pin">C1 · 220 µF / 35 V</text><text x="1210" y="385" class="small">Elko direkt am Treiber</text>
+<path d="M1495 270 V420" class="wire ground"/>
+<!-- Grounds use identical symbols and labels -->
+<g stroke="#344452" stroke-width="3" fill="none">
+<path d="M1150 420 H1190 M1156 428 H1184 M1163 436 H1177"/>
+<path d="M1475 420 H1515 M1481 428 H1509 M1488 436 H1502"/>
+</g>
+<text x="1170" y="462" text-anchor="middle" class="small">GND</text><text x="1495" y="462" text-anchor="middle" class="small">GND</text>
+<!-- motor and distinct winding circuits -->
+<rect x="1370" y="485" width="165" height="235" rx="14" fill="#f8f9f6" stroke="#9aaebb" stroke-width="2"/>
+<text x="1452" y="520" text-anchor="middle" class="head">NEMA17</text>
+<path d="M1100 480 H1330 V550 H1400 M1100 530 H1300 V590 H1400" class="wire coilA"/>
+<path d="M1100 610 H1300 V630 H1400 M1100 660 H1330 V670 H1400" class="wire coilB"/>
+<path d="M1400 550 H1490 c14 0 14 10 0 10 c14 0 14 10 0 10 c14 0 14 10 0 10 c14 0 14 10 0 10 H1400" fill="none" stroke="#b35123" stroke-width="5"/>
+<path d="M1400 630 H1490 c14 0 14 10 0 10 c14 0 14 10 0 10 c14 0 14 10 0 10 c14 0 14 10 0 10 H1400" fill="none" stroke="#517d36" stroke-width="5"/>
+<text x="1445" y="577" text-anchor="middle" class="small">Spule A</text><text x="1445" y="657" text-anchor="middle" class="small">Spule B</text>
+<text x="1230" y="762" class="small">Paare mit Ohmmeter bestimmen.</text><text x="1230" y="788" class="small">Farben sind keine Kabelfarben.</text>
+<!-- ground wiring -->
+<path d="M270 740 V850 H990 V740 M890 740 V850" class="wire ground"/>
+<circle cx="890" cy="850" r="6" fill="#344452"/>
+<path d="M630 850 V870 M610 870 H650 M616 878 H644 M623 886 H637" fill="none" stroke="#344452" stroke-width="3"/>
+<circle cx="630" cy="850" r="6" fill="#344452"/>
+<text x="660" y="879" class="pin">GND · gemeinsame DC-Masse</text>
+<text x="800" y="641" class="small">Frei: TX, RX, CK/TYPE,</text><text x="800" y="667" class="small">DIAG und INDEX</text>
+<!-- footnotes -->
+<rect x="65" y="925" width="1470" height="125" rx="12" fill="#f3f6f8"/>
+<text x="85" y="953" class="note">Alle GND-Symbole elektrisch verbinden: C6-GND, Treiber-GND, C1− und Netzteil−. GND ist hier nicht Schutzleiter.</text>
+<text x="85" y="982" class="note">R1 liegt zwischen EN und 3V3, nicht in Serie zum Signal. C1 liegt parallel zu VM/GND; Polarität beachten.</text>
+<text x="85" y="1011" class="note">Vor Motorbetrieb Stromgrenze einstellen (R110: Startwert VREF ≈ 0,70 V). Nur spannungsfrei umstecken.</text>
+<text x="85" y="1039" class="small">* F1: Sicherung passend zu Leitung/Stecker auslegen. Nur lastfreier Test. Dokumentenprüfung erfolgt; Hardwaretest ausstehend.</text>
+<text x="65" y="1080" class="small">AURA · 25.11.2026 · Quellen: MuseLab nanoESP32-C6-Schaltplan v1.0 / FYSETC S2209 V4.0 / TMC2209 Rev.1.09</text>
+</svg>

@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURA</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/stil.css">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-aura" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 10v4M15 10v4"/></symbol>
+  <symbol id="i-start" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V21h14V9.5"/></symbol>
+  <symbol id="i-verlauf" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-auswertung" viewBox="0 0 24 24"><path d="M4 21V11M10 21V4M16 21v-7M21 21H3"/></symbol>
+  <symbol id="i-steuerung" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></symbol>
+  <symbol id="i-regeln" viewBox="0 0 24 24"><path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M12 6h8M12 12h8M12 18h8"/></symbol>
+  <symbol id="i-abmelden" viewBox="0 0 24 24"><path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="18" r="1.5"/><path d="M8 14a5.5 5.5 0 0 1 8 0M5 10.5a10 10 0 0 1 14 0M2.5 7a14 14 0 0 1 19 0"/></symbol>
+  <symbol id="i-auge" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-motor" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="i-kamera" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-an" viewBox="0 0 24 24"><path d="M12 3v9M6.5 6.5a8 8 0 1 0 11 0"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-weiter" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+  <symbol id="i-bild" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5"/><circle cx="16" cy="9" r="1"/></symbol>
+  <symbol id="i-mitte" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-licht" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-.7.7-1 1.3-1 2H9c0-.7-.3-1.3-1-2z"/></symbol>
+  <symbol id="i-ja" viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></symbol>
+  <symbol id="i-nein" viewBox="0 0 24 24"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></symbol>
+  <symbol id="i-verbeugen" viewBox="0 0 24 24"><path d="M5 20V10a6 6 0 0 1 12 0v6M13 12l4 4 4-4"/></symbol>
+  <symbol id="i-nachdenken" viewBox="0 0 24 24"><path d="M4 4h16v12H11l-5 4v-4H4zM8 10h.01M12 10h.01M16 10h.01"/></symbol>
+  <symbol id="i-hand_heben" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v2M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-6-2.3L2.400 16a2 2 0 0 1 2.8-2.8L7 15"/></symbol>
+  <symbol id="i-winken" viewBox="0 0 24 24"><path d="M8 21v-6L6 9.5M8 12V5M12 12V3M16 12V5M8 21h8v-7l3-3M2 5a6 6 0 0 0 0 6M22 3a6 6 0 0 1 0 5"/></symbol>
+  <symbol id="i-beide_haende" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M4 3v6l5 5v7h6v-7l5-5V3"/></symbol>
+  <symbol id="i-daumen_hoch" viewBox="0 0 24 24"><path d="M7 10v12M15 6l-1 4h5.8a2 2 0 0 1 2 2.600l-2.400 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3l5-8a3 3 0 0 1 3 4z"/></symbol>
+  <symbol id="i-victory" viewBox="0 0 24 24"><path d="M9 13L6 3M13 13l4-10M7 13h9a1 1 0 0 1 1 1v3a5 5 0 0 1-10 0z"/></symbol>
+  <symbol id="i-zeigefinger" viewBox="0 0 24 24"><path d="M9 13V3M7 13h9a1 1 0 0 1 1 1v3a5 5 0 0 1-10 0zM13 13v3"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><circle cx="8" cy="13" r="4"/><path d="M12 13l1-9M12.5 14L17 5M12 15.5l8-6M9 17l2 4h4l2-6"/></symbol>
+  <symbol id="i-daumen_runter" viewBox="0 0 24 24"><g transform="rotate(180 12 12)"><path d="M7 10v12M15 6l-1 4h5.8a2 2 0 0 1 2 2.600l-2.400 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3l5-8a3 3 0 0 1 3 4z"/></g></symbol>
+  <symbol id="i-umschauen" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+</svg>
+<header>
+  <strong class="marke">AURA</strong>
+  <nav aria-label="Bereiche">
+    <a href="#uebersicht" title="Start"><svg class="i" aria-hidden="true"><use href="#i-start"/></svg><span>Start</span></a>
+    <a href="#verlauf" title="Verlauf"><svg class="i" aria-hidden="true"><use href="#i-verlauf"/></svg><span>Verlauf</span></a>
+    <a href="#auswertung" title="Auswertung"><svg class="i" aria-hidden="true"><use href="#i-auswertung"/></svg><span>Auswertung</span></a>
+    <a href="#steuerung" title="Steuerung"><svg class="i" aria-hidden="true"><use href="#i-steuerung"/></svg><span>Steuerung</span></a>
+    <a href="#einstellungen" title="Regeln"><svg class="i" aria-hidden="true"><use href="#i-regeln"/></svg><span>Regeln</span></a>
+  </nav>
+  <button id="abmelden" class="leise" title="Abmelden" aria-label="Abmelden"><svg class="i" aria-hidden="true"><use href="#i-abmelden"/></svg></button>
+  <dl id="status" class="status" aria-label="Aktueller Status">
+    <div title="AURA"><dt><svg class="i" aria-hidden="true"><use href="#i-aura"/></svg><span class="nur-vor">AURA</span></dt><dd id="s-aura">–</dd></div>
+    <div title="Radar"><dt><svg class="i" aria-hidden="true"><use href="#i-radar"/></svg><span class="nur-vor">Radar</span></dt><dd id="s-radar">–</dd></div>
+    <div title="Augen, Licht"><dt><svg class="i" aria-hidden="true"><use href="#i-auge"/></svg><span class="nur-vor">Augen, Licht</span></dt><dd id="s-augen">–</dd></div>
+    <div title="Motoren"><dt><svg class="i" aria-hidden="true"><use href="#i-motor"/></svg><span class="nur-vor">Motoren</span></dt><dd id="s-motoren">–</dd></div>
+    <div title="Kamera"><dt><svg class="i" aria-hidden="true"><use href="#i-kamera"/></svg><span class="nur-vor">Kamera</span></dt><dd id="s-kamera">–</dd></div>
+    <div title="Letzte Geste"><dt><svg class="i" aria-hidden="true"><use href="#i-hand_heben"/></svg><span class="nur-vor">Letzte Geste</span></dt><dd id="s-geste">–</dd></div>
+  </dl>
+</header>
+<p id="stoerung" class="stoerung" role="alert" hidden></p>
+
+<main>
+<section id="seite-uebersicht" class="seite" aria-label="Übersicht">
+  <div class="karte haltung">
+    <div class="rund" id="rund"><img id="gesicht" alt="" hidden><span id="rund-aus">Display aus</span></div>
+    <div>
+      <h1 id="satz" aria-live="polite">Verbinde …</h1>
+      <p id="grund" class="gross"></p>
+      <p id="seit" class="neben"></p>
+      <button id="pause" class="haupt"><svg class="i" aria-hidden="true"><use href="#i-pause"/></svg><span id="pause-text">Pausieren</span></button>
+    </div>
+  </div>
+
+  <div class="kacheln">
+    <div class="karte">
+      <h2>Radar</h2>
+      <p class="wert" id="radar-wert">–</p>
+      <p class="neben" id="radar-seit"></p>
+      <dl class="pegel">
+        <dt>Bewegung</dt><dd><meter id="m-bewegt" min="0" max="100" value="0"></meter></dd>
+        <dt>Ruhend</dt><dd><meter id="m-ruhig" min="0" max="100" value="0"></meter></dd>
+      </dl>
+    </div>
+    <div class="karte">
+      <h2>Meldungen heute</h2>
+      <p class="wert"><span id="heute">–</span> <small id="limit"></small></p>
+      <p class="neben" id="letzte"></p>
+      <p class="neben" id="naechste"></p>
+    </div>
+    <div class="karte">
+      <h2>Kamera</h2>
+      <p class="wert" id="kamera-wert">–</p>
+      <p class="neben" id="kamera-neben">Nur auf Knopfdruck, Bild nur auf Wunsch.</p>
+      <a href="#steuerung">Zur Steuerung</a>
+    </div>
+  </div>
+
+  <div class="zwei">
+    <div class="karte">
+      <h2>So kam die Entscheidung zustande</h2>
+      <p class="neben">Die Regeln werden von oben nach unten geprüft. Die erste, die zutrifft, entscheidet.</p>
+      <ol id="regeln" class="regeln"></ol>
+    </div>
+    <div class="karte">
+      <h2>Letzte Entscheidungen</h2>
+      <ul id="kurz" class="liste"></ul>
+      <a href="#verlauf">Ganzer Verlauf</a>
+    </div>
+  </div>
+</section>
+
+<section id="seite-verlauf" class="seite" aria-label="Verlauf" hidden>
+  <div class="karte">
+    <div class="kopfzeile">
+      <h2>Tagesverlauf</h2>
+      <div class="gruppe">
+        <button id="tag-zurueck" aria-label="Vorheriger Tag">‹</button>
+        <input type="date" id="datum" aria-label="Datum">
+        <button id="tag-vor" aria-label="Nächster Tag">›</button>
+      </div>
+    </div>
+    <p class="neben" id="tag-summe"></p>
+    <div id="zeitband" class="zeitband" role="group" aria-label="Anwesenheit über den Tag"></div>
+    <div id="stunden" class="stunden" aria-hidden="true"></div>
+    <ul class="legende">
+      <li><i class="l-da"></i>jemand da</li><li><i class="l-weg"></i>niemand da</li>
+      <li><i class="l-leer"></i>keine Daten</li><li><i class="l-meldung"></i>Meldung</li>
+    </ul>
+    <details><summary>Als Tabelle</summary><div class="breit"><table>
+      <thead><tr><th>Von</th><th>Bis</th><th>Zustand</th></tr></thead><tbody id="tag-tabelle"></tbody>
+    </table></div></details>
+  </div>
+
+  <div class="karte">
+    <div class="kopfzeile">
+      <h2>Entscheidungen</h2>
+      <select id="filter" aria-label="Entscheidungen filtern">
+        <option value="">Alle</option>
+        <option value="aufmerksam">Nur Meldungen</option>
+        <option value="do_nothing">Nur Zurückhaltung</option>
+      </select>
+    </div>
+    <div class="breit"><table class="paare">
+      <thead><tr><th>Zeit</th><th>Entscheidung</th><th>Begründung</th></tr></thead><tbody id="entscheidungen"></tbody>
+    </table></div>
+    <button id="mehr">Ältere anzeigen</button>
+  </div>
+
+  <div class="karte">
+    <h2>Bedienung und Reaktionen</h2>
+    <div class="breit"><table class="paare">
+      <thead><tr><th>Zeit</th><th>Ausgelöst von</th><th>Aktion</th></tr></thead><tbody id="aktionen"></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="seite-auswertung" class="seite" aria-label="Auswertung" hidden>
+  <div class="kopfzeile">
+    <label class="reihe">Zeitraum
+      <select id="zeitraum"><option value="7">7 Tage</option><option value="14" selected>14 Tage</option><option value="30">30 Tage</option></select>
+    </label>
+    <div class="gruppe">
+      <a class="knopf" id="csv-anwesenheit" download>Anwesenheit als CSV</a>
+      <a class="knopf" id="csv-entscheidungen" download>Entscheidungen als CSV</a>
+    </div>
+  </div>
+  <p id="keine-daten" class="karte" hidden>In diesem Zeitraum gibt es noch keine Messungen. Die Auswertung füllt sich, während AURA läuft.</p>
+  <div id="auswertung-inhalt" class="seite">
+    <div id="kennzahlen" class="kacheln eng"></div>
+    <div class="karte">
+      <h2>Anwesenheit je Tag, in Stunden</h2>
+      <div id="tage" class="saeulen" role="group" aria-label="Anwesenheit je Tag"></div>
+      <details><summary>Als Tabelle</summary><div class="breit"><table>
+        <thead><tr><th>Tag</th><th>Anwesend</th><th>Meldungen</th></tr></thead><tbody id="tage-tabelle"></tbody>
+      </table></div></details>
+    </div>
+    <div class="karte">
+      <h2>Wann ist jemand da?</h2>
+      <p class="neben">Anteil der gemessenen Zeit je Wochentag und Stunde.</p>
+      <div class="breit"><div id="raster" class="raster" role="group" aria-label="Anwesenheit nach Wochentag und Stunde"></div></div>
+      <ul class="legende"><li><i class="l-leer rand"></i>nicht gemessen</li><li>0 % <i class="verlauf"></i> 100 %</li></ul>
+    </div>
+    <div class="karte">
+      <h2>Wie hat AURA entschieden?</h2>
+      <p class="neben">Wie oft welche Regel den Ausschlag gab. Gezählt wird jeder Wechsel, nicht die Dauer.</p>
+      <ul id="regelbalken" class="balken"></ul>
+    </div>
+    <p class="neben">Das Radar erkennt nur, ob jemand da ist, nicht wer. Abwesenheiten unter 5 Minuten zählen zum selben Aufenthalt.</p>
+  </div>
+</section>
+
+<section id="seite-steuerung" class="seite" aria-label="Steuerung" hidden>
+  <div class="karte">
+    <div class="kopfzeile"><h2><svg class="i" aria-hidden="true"><use href="#i-motor"/></svg>Motoren</h2><strong id="motor-zustand">Aus</strong></div>
+    <div class="schalterzeile">
+      <button id="motor" class="haupt" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-an"/></svg><span id="motor-text">Motoren einschalten</span></button>
+      <label class="reihe"><svg class="i" aria-hidden="true"><use href="#i-verlauf"/></svg>Automatisch aus nach <select id="motor-dauer"></select></label>
+    </div>
+    <p id="motor-hinweis" class="neben">Vorher den Kopf von Hand vorn an den Anschlag legen und den Sockel auf die Markierung drehen. Der Kopf fährt dann sofort 25° hoch.</p>
+    <p id="motor-grund" class="neben"></p>
+    <div id="fahren" hidden>
+      <p class="neben">Diese Seite offen lassen, sonst sperrt AURA nach 5 Sekunden.</p>
+      <div class="achsen">
+        <label for="pan"><svg class="i" aria-hidden="true"><use href="#i-nein"/></svg>Drehen <output id="pan-wert"></output></label>
+        <input type="range" id="pan" min="-20" max="20" step="1" value="0">
+        <label for="tilt"><svg class="i" aria-hidden="true"><use href="#i-ja"/></svg>Neigen <output id="tilt-wert"></output></label>
+        <input type="range" id="tilt" min="-10" max="10" step="1" value="0">
+      </div>
+      <div class="gruppe">
+        <button id="mitte"><svg class="i" aria-hidden="true"><use href="#i-mitte"/></svg>Zur Mitte</button>
+        <button id="person" title="Schaltet dafür kurz die Kamera ein"><svg class="i" aria-hidden="true"><use href="#i-person"/></svg>Zur Person</button>
+      </div>
+    </div>
+    <div id="fremd" hidden>
+      <p class="neben">Die Motoren werden auf einer anderen Seite gesteuert. Nur übernehmen, wenn du AURA siehst. Die andere Seite kann dann nicht mehr fahren.</p>
+      <button id="uebernehmen"><svg class="i" aria-hidden="true"><use href="#i-steuerung"/></svg>Steuerung hierher übernehmen</button>
+    </div>
+  </div>
+
+  <div class="karte">
+    <h2>Gesten</h2>
+    <p class="neben" id="gesten-hinweis">Dafür zuerst die Motoren einschalten.</p>
+    <div id="gesten" class="gruppe umbruch"></div>
+  </div>
+
+  <div class="karte">
+    <div class="kopfzeile">
+      <h2>Emotionen</h2>
+      <button id="gesicht-aus">Ausschalten</button>
+    </div>
+    <p class="neben">Sind die Motoren an, bewegt sich der Körper mit.</p>
+    <div id="emotionen" class="emotionen"></div>
+  </div>
+
+  <form class="karte" id="lichtformular">
+    <h2><svg class="i" aria-hidden="true"><use href="#i-licht"/></svg>Licht</h2>
+    <div class="felder">
+      <label>Oben am Kopf <select id="oben-art"><option value="">Wie die Emotion</option><option value="farbe">Eigene Farbe</option></select></label>
+      <label>Farbe oben <input type="color" id="oben" value="#ffb454"></label>
+      <label>Unten am Fuß <select id="unten-art"><option value="">Wie die Emotion</option><option value="farbe">Eigene Farbe</option></select></label>
+      <label>Farbe unten <input type="color" id="unten" value="#ffb454"></label>
+    </div>
+    <label for="stufe">Helligkeit <output id="stufe-wert"></output></label>
+    <input type="range" id="stufe" min="1" max="24" value="16">
+    <p class="neben">Die Helligkeit ist begrenzt, weil beide Streifen noch am 5-V-Anschluss des ESP hängen.</p>
+  </form>
+
+  <div class="karte">
+    <div class="kopfzeile">
+      <h2><svg class="i" aria-hidden="true"><use href="#i-kamera"/></svg>Kamera</h2>
+      <div class="gruppe umbruch">
+        <button id="kamera-bild" aria-pressed="false" disabled><svg class="i" aria-hidden="true"><use href="#i-bild"/></svg><span id="kamera-bild-text">Bild zeigen</span></button>
+        <button id="kamera" class="haupt" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-an"/></svg><span id="kamera-knopf">Einschalten</span></button>
+      </div>
+    </div>
+    <label class="zeile"><input type="checkbox" id="gesten-an" checked> Meine Gesten erkennen</label>
+    <p id="kamera-text" class="neben" aria-live="polite"></p>
+    <div id="buehne" class="buehne" role="img" aria-label="Lage erkannter Personen"><img id="live" alt="" hidden><span id="buehne-text">Kamera aus</span></div>
+    <p id="erkannt" class="erkannt" role="status"></p>
+    <ul class="zeichen" aria-label="Gesten mit Lichtfarbe">
+      <li><svg class="i" aria-hidden="true"><use href="#i-winken"/></svg>Winken<i class="l-gelb"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-hand_heben"/></svg>Hand heben<i class="l-weiss"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-beide_haende"/></svg>Beide Hände<i class="l-orange"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-daumen_hoch"/></svg>Daumen hoch<i class="l-gruen"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-daumen_runter"/></svg>Daumen runter<i class="l-rot"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-victory"/></svg>Victory<i class="l-violett"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-zeigefinger"/></svg>Zeigefinger<i class="l-blau"></i></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg>OK<i class="l-tuerkis"></i></li>
+    </ul>
+    <details><summary>So machst du die Gesten</summary>
+    <dl class="gestenliste">
+      <dt>Winken</dt><dd>Eine Hand über der Schulter hin und her: AURA freut sich, Licht gelb.</dd>
+      <dt>Hand heben</dt><dd>Eine Hand 1 Sekunde ruhig über der Schulter: AURA wird aufmerksam, Licht weiß.</dd>
+      <dt>Beide Hände heben</dt><dd>1 Sekunde ruhig: AURA ist überrascht, Licht orange.</dd>
+      <dt>Daumen hoch</dt><dd>Faust, Daumen nach oben: AURA freut sich, Licht grün.</dd>
+      <dt>Daumen runter</dt><dd>Faust, Daumen nach unten: AURA ist traurig, Licht rot.</dd>
+      <dt>Victory</dt><dd>Zeige- und Mittelfinger gespreizt nach oben: AURA zwinkert, Licht violett.</dd>
+      <dt>Zeigefinger hoch</dt><dd>Nur der Zeigefinger nach oben: AURA wird neugierig, Licht blau.</dd>
+      <dt>OK</dt><dd>Daumen und Zeigefinger zum Ring, die anderen gestreckt: AURA ist verliebt, Licht türkis.</dd>
+    </dl>
+    <p class="neben">Schultern, Ellbogen und Hände müssen im Bild sein. Halte Fingerzeichen etwa auf Brusthöhe 1 Sekunde ruhig, am besten 1 bis 2 Meter vor der Kamera. Nimm die Hände danach wieder herunter. Sind die Motoren an, nickt oder verbeugt sich AURA dazu, außer beim Zeigefinger. Bei jeder erkannten Geste blinken beide Streifen dreimal in ihrer Farbe. Gesten ersetzen nicht den STOPP-Knopf.</p>
+    </details>
+    <details><summary>Was mit dem Bild passiert</summary>
+    <p class="neben">Ohne „Bild zeigen“ werden nur Rahmen übertragen. Mit Bild geht es unverschlüsselt durch dein Heimnetz und ist auf jeder angemeldeten Seite zu sehen. Gespeichert wird nichts, niemand wird identifiziert. Am Display leuchtet ein roter Punkt, nach 10 Minuten geht die Kamera von selbst aus.</p>
+    </details>
+  </div>
+</section>
+
+<section id="seite-einstellungen" class="seite" aria-label="Einstellungen" hidden>
+  <form class="karte" id="formular">
+    <h2>Wann AURA sich melden darf</h2>
+    <label class="zeile"><input type="checkbox" id="ruhe-an"> Ruhezeit einhalten</label>
+    <div class="felder">
+      <label>Ruhe von <input type="time" id="ruhe-von" required></label>
+      <label>bis <input type="time" id="ruhe-bis" required></label>
+    </div>
+    <div class="felder">
+      <label>Jemand ist mindestens da (Sekunden) <input type="number" id="verweilen" min="0" max="3600" required></label>
+      <label>Abstand zwischen Meldungen (Minuten) <input type="number" id="abstand" min="0" max="1440" step="any" required></label>
+      <label>Meldungen pro Tag höchstens <input type="number" id="max" min="0" max="1440" required></label>
+    </div>
+    <label class="zeile"><input type="checkbox" id="wiederholen"> Auch wiederholt melden, solange jemand da ist</label>
+    <p class="neben">Mit Haken meldet sich AURA jedes Mal, wenn der Abstand vorbei ist. Ohne Haken nur einmal, bis jemand weggeht und wiederkommt.</p>
+    <h2>Was bei einer Meldung passiert</h2>
+    <label class="zeile"><input type="checkbox" id="reagieren"> 10 Sekunden „Hinweis“ zeigen</label>
+    <p class="neben">Ohne Haken wird die Meldung nur im Verlauf festgehalten. Sind die Motoren gerade an, nickt AURA dazu.</p>
+    <button class="haupt">Speichern</button>
+    <p id="gespeichert" class="neben" role="status"></p>
+  </form>
+
+  <div class="karte">
+    <h2>Gespeicherte Daten</h2>
+    <p>Der Verlauf zeigt, wann jemand am Platz war. Er bleibt auf dem Raspberry Pi, Einträge werden nach <span id="tage-aufbewahrung">30</span> Tagen gelöscht.</p>
+    <button id="loeschen" class="gefahr">Verlauf löschen</button>
+  </div>
+</section>
+</main>
+
+<button id="stopp" class="stopp" hidden>STOPP</button>
+<div id="tipp" class="tipp" role="tooltip" hidden></div>
+<dialog id="frage">
+  <h2>Verlauf löschen?</h2>
+  <p>Entscheidungen, Anwesenheit und Bedienung werden endgültig gelöscht. Tageslimit und Mindestabstand beginnen von vorn.</p>
+  <form method="dialog" class="gruppe">
+    <button value="nein">Behalten</button><button value="ja" class="gefahr">Verlauf löschen</button>
+  </form>
+</dialog>
+<script src="/static/seite.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+ "version": "1224260109120425",
+ "aufloesung": "000000000000",
+ "basis": "000e0a0000",
+ "korrektur_aktiv": "0000",
+ "licht": "0000",
+ "schwellen_bewegt": "232323231e1e1e1e1e1e1e232323",
+ "schwellen_ruhig": "28280f0f0f0f0f0f0f0f0f0f0f0f",
+ "lesbar": {
+  "min_gate": 0,
+  "max_gate": 14,
+  "timeout_s": 10,
+  "out_pegel": 0,
+  "bewegt": [
+   35,
+   35,
+   35,
+   35,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   35,
+   35,
+   35
+  ],
+  "ruhig": [
+   40,
+   40,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15
+  ]
+ }
+}

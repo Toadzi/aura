@@ -1,0 +1,42 @@
+AURA V12.4 W    /    Passprototyp ab vorhandener Drehscheibe 23
+19 STL-Dateien für 24 Einzelteile. In mm bei 100 % importieren.
+
+Menge      Datei                                 Abmessungen X × Y × Z in mm
+[ ] 1 ×    24_Rumpf_H90_Seiten_geschlossen_1x.stl                    157,87 × 157,86 × 152
+[ ] 1 ×    30_Pi5_Traeger_1x.stl                  74 × 12 × 60
+[ ] 4 ×    31_Distanz_4mm_4x.stl                  5,6 × 5,6 × 4
+[ ] 1 ×    34_Grundschiene_1x.stl                 62 × 20 × 8
+[ ] 1 ×    40_Deckel_1x.stl                       127,8 × 127,79 × 18
+[ ] 1 ×    41_Gabelarm_links_1x.stl               94 × 56 × 9,4
+[ ] 1 ×    41_Gabelarm_rechts_1x.stl              94 × 56 × 9,4
+[ ] 1 ×    43_V_Sattel_1x.stl                     10 × 40 × 8,6
+[ ] 1 ×    44_Druckbacke_1x.stl                   7,8 × 21 × 5,5
+[ ] 1 ×    45_Kabelkragen_1x.stl                  41 × 32 × 8
+[ ] 1 ×    46_Gabelfuss_links_1x.stl              34,6 × 41 × 10
+[ ] 1 ×    46_Gabelfuss_rechts_1x.stl             34,6 × 41 × 10
+[ ] 1 ×    50_Kopfschale_mit_Zapfen_1x.stl        170,7 × 92 × 79
+[ ] 1 ×    55_Front_mit_Domen_1x.stl              150 × 86 × 11,5
+[ ] 1 ×    58_LED_Diffusor_transluzent_1x.stl     103,8 × 4,4 × 2,8
+[ ] 1 ×    60_LED_Steg_1x.stl                     112 × 6 × 3,6
+[ ] 1 ×    61_Displayrahmen_1x.stl                79 × 70 × 8,6
+[ ] 2 ×    62_Display_Haltesteg_2x.stl            77 × 8 × 3
+[ ] 2 ×    75_Rundkappe_2x.stl                    48,6 × 48,6 × 14,9
+
+Zuerst die Grundschiene 34, den Halter 30 und vier Distanzen 31 prüfen.
+Den separaten Prüfring am Vierlochbild und die Trägerbohrungen mit 52 mm
+Mittenabstand an der echten Scheibe testen. Die Schiene sitzt vollständig oben.
+Die Schrauben darunter müssen am Motor und an den Leitungen vorbeikommen.
+Die 62 mm tiefe Schürze vor dem grossen Druck am Sockel kontrollieren.
+Sie endet rechnerisch 23 mm über Tisch. Die Oberkante des LED-Rings
+liegt laut Foto bei rund 19 mm. Lose Leitungen aus dem Drehspalt halten.
+Beide Seiten von Teil 24 sind geschlossen.
+Der Kabelauslass (44 × 12 mm) sitzt mittig über den sieben Lüftungsschlitzen.
+Pi hochkant einsetzen, USB/LAN von vorn links, GPIO unten. Winkelstecker
+und PCIe-Bogen vorab mit der realen Hardware prüfen. Die Prüfräume im
+STEP enden 6,5 mm seitlich der Pi-Platinenkante und stellen keine
+vermessenen Stecker dar. Deckellaschen beim Einschub beachten.
+Kabel ohne Zug und Knicke führen. Kühlung und Stützbedarf prüfen.
+
+58 lichtdurchlässig drucken. 43 und 44 nur für die Passprobe verwenden.
+Die Klemmkraft für Motorbetrieb ist ungeprüft. Scheibe 23, Statuslicht,
+Fenster 56, Elektronik, Lager, Magnete und Verbindungsmittel separat.
